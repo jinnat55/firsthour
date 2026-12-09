@@ -1,0 +1,173 @@
+/* FirstHour design tokens. All colours, sizes and effects come from here; components never hard-code values.
+ * Theme: calm deep navy + teal (trust, action) + warm amber (urgency only). Dark UI; print.css switches to ink on paper.
+ *
+ * WCAG contrast pairs (computed, WCAG 2.x relative luminance):
+ *   --fh-text   #EEF4FB on --fh-bg #061224        16.94:1  AAA
+ *   --fh-text   #EEF4FB on --fh-navy-700 #1A3A63  10.37:1  AAA
+ *   --fh-muted  #A7BBD4 on --fh-bg #061224         9.56:1  AAA
+ *   --fh-muted  #A7BBD4 on --fh-navy-800 #10284A   7.51:1  AAA
+ *   --fh-muted  #A7BBD4 on --fh-navy-700 #1A3A63   5.85:1  AA   (lowest allowed muted pairing)
+ *   --fh-teal   #2BD4BD on --fh-navy-800           7.90:1  AAA  (links, accents)
+ *   --fh-amber  #FBBF4D on --fh-navy-800           8.89:1  AAA  (urgency text)
+ *   --fh-on-accent #061224 on --fh-teal            10.05:1 AAA  (primary button)
+ *   --fh-on-accent #061224 on --fh-amber           11.31:1 AAA  (urgent button/banner)
+ *   --fh-danger #FCA5A5 on --fh-navy-800           7.77:1  AAA
+ *   --fh-success #86EFAC on --fh-navy-800          10.50:1 AAA
+ *   --fh-focus  #5EEAD4 on --fh-bg                 12.68:1 (focus ring >= 3:1 non-text)
+ *   print: #111111 on #FFFFFF 18.88:1; teal-700 #0F766E on white 5.47:1; amber-800 #92400E on white 7.09:1
+ * Glass surfaces are translucent over navy; text on glass is checked against --fh-navy-700 (worst case).
+ */
+
+:root {
+  /* Palette */
+  --fh-navy-950: #061224;
+  --fh-navy-900: #0a1b33;
+  --fh-navy-800: #10284a;
+  --fh-navy-700: #1a3a63;
+  --fh-navy-600: #26507f;
+  --fh-ink-50: #eef4fb;
+  --fh-ink-300: #a7bbd4;
+  --fh-teal-300: #5eead4;
+  --fh-teal-400: #2bd4bd;
+  --fh-teal-500: #14b8a6;
+  --fh-teal-700: #0f766e;
+  --fh-amber-300: #fcd581;
+  --fh-amber-400: #fbbf4d;
+  --fh-amber-800: #92400e;
+  --fh-red-300: #fca5a5;
+  --fh-green-300: #86efac;
+
+  /* Semantic colours (use these in components) */
+  --fh-bg: var(--fh-navy-950);
+  --fh-bg-gradient:
+    radial-gradient(1200px 700px at 85% -10%, rgb(43 212 189 / 0.14), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgb(251 191 77 / 0.08), transparent 55%),
+    linear-gradient(180deg, var(--fh-navy-900), var(--fh-navy-950));
+  --fh-surface: rgb(26 58 99 / 0.55);          /* glass card */
+  --fh-surface-solid: var(--fh-navy-800);       /* fallback when no backdrop-filter, and high contrast */
+  --fh-surface-raised: rgb(38 80 127 / 0.6);
+  --fh-border: rgb(167 187 212 / 0.18);
+  --fh-border-strong: rgb(167 187 212 / 0.4);
+  --fh-highlight: rgb(255 255 255 / 0.08);      /* top inner glint for 3D feel */
+  --fh-text: var(--fh-ink-50);
+  --fh-muted: var(--fh-ink-300);
+  --fh-accent: var(--fh-teal-400);
+  --fh-accent-strong: var(--fh-teal-500);
+  --fh-urgent: var(--fh-amber-400);
+  --fh-on-accent: var(--fh-navy-950);
+  --fh-danger: var(--fh-red-300);
+  --fh-success: var(--fh-green-300);
+  --fh-focus: var(--fh-teal-300);
+
+  /* Certainty chips */
+  --fh-cert-time: var(--fh-amber-400);
+  --fh-cert-usual: var(--fh-teal-400);
+  --fh-cert-may: var(--fh-ink-300);
+
+  /* Type: system stack only, no webfonts */
+  --fh-font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --fh-font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  --fh-scale: 1;                                 /* helper mode raises this */
+  --fh-step--1: calc(clamp(0.875rem, 0.84rem + 0.15vw, 0.95rem) * var(--fh-scale));
+  --fh-step-0: calc(clamp(1rem, 0.96rem + 0.2vw, 1.125rem) * var(--fh-scale));
+  --fh-step-1: calc(clamp(1.2rem, 1.12rem + 0.4vw, 1.4rem) * var(--fh-scale));
+  --fh-step-2: calc(clamp(1.44rem, 1.3rem + 0.7vw, 1.8rem) * var(--fh-scale));
+  --fh-step-3: calc(clamp(1.73rem, 1.5rem + 1.15vw, 2.4rem) * var(--fh-scale));
+  --fh-step-4: calc(clamp(2.07rem, 1.7rem + 1.9vw, 3.2rem) * var(--fh-scale));
+  --fh-leading: 1.6;
+  --fh-leading-tight: 1.2;
+  --fh-measure: 68ch;
+
+  /* Spacing (4px base) */
+  --fh-space-1: 0.25rem;
+  --fh-space-2: 0.5rem;
+  --fh-space-3: 0.75rem;
+  --fh-space-4: 1rem;
+  --fh-space-5: 1.5rem;
+  --fh-space-6: 2rem;
+  --fh-space-7: 3rem;
+  --fh-space-8: 4rem;
+
+  /* Radii */
+  --fh-radius-sm: 8px;
+  --fh-radius-md: 14px;
+  --fh-radius-lg: 22px;
+  --fh-radius-pill: 999px;
+
+  /* Layered soft 3D shadows (ambient + key + contact) */
+  --fh-shadow-1:
+    0 1px 1px rgb(0 0 0 / 0.25),
+    0 2px 6px rgb(0 0 0 / 0.2);
+  --fh-shadow-2:
+    0 1px 2px rgb(0 0 0 / 0.3),
+    0 6px 14px rgb(0 0 0 / 0.25),
+    0 18px 40px rgb(0 0 0 / 0.25);
+  --fh-shadow-3:
+    0 2px 4px rgb(0 0 0 / 0.3),
+    0 12px 28px rgb(0 0 0 / 0.3),
+    0 32px 72px rgb(0 0 0 / 0.35);
+  --fh-shadow-inset: inset 0 1px 0 var(--fh-highlight), inset 0 -1px 0 rgb(0 0 0 / 0.25);
+  --fh-glow-accent: 0 0 0 1px rgb(43 212 189 / 0.35), 0 8px 24px rgb(43 212 189 / 0.25);
+  --fh-glow-urgent: 0 0 0 1px rgb(251 191 77 / 0.45), 0 8px 24px rgb(251 191 77 / 0.25);
+
+  /* Glass */
+  --fh-blur: 14px;
+  --fh-saturate: 140%;
+
+  /* Focus ring: 3px ring with a bg-coloured gap so it shows on any surface */
+  --fh-focus-ring: 0 0 0 3px var(--fh-bg), 0 0 0 6px var(--fh-focus);
+
+  /* Targets and layout */
+  --fh-target: 48px;                             /* min touch target */
+  --fh-content: 72rem;
+
+  /* Motion */
+  --fh-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --fh-dur-1: 120ms;
+  --fh-dur-2: 220ms;
+  --fh-dur-3: 420ms;
+  --fh-tilt-x: 0deg;                              /* set from JS via style.setProperty (CSSOM allowed by CSP) */
+  --fh-tilt-y: 0deg;
+}
+
+/* Helper mode: bigger everything */
+:root[data-helper="on"] {
+  --fh-scale: 1.25;
+  --fh-target: 56px;
+}
+
+/* High contrast: solid surfaces, pure text, no glass or glows */
+:root[data-contrast="high"] {
+  --fh-bg-gradient: var(--fh-navy-950);
+  --fh-surface: var(--fh-navy-950);
+  --fh-surface-raised: var(--fh-navy-950);
+  --fh-border: var(--fh-ink-50);
+  --fh-border-strong: #ffffff;
+  --fh-text: #ffffff;
+  --fh-muted: var(--fh-ink-50);
+  --fh-blur: 0px;
+  --fh-glow-accent: none;
+  --fh-glow-urgent: none;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --fh-bg-gradient: var(--fh-navy-950);
+    --fh-surface: var(--fh-navy-950);
+    --fh-surface-raised: var(--fh-navy-950);
+    --fh-border: var(--fh-ink-50);
+    --fh-text: #ffffff;
+    --fh-muted: var(--fh-ink-50);
+    --fh-blur: 0px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fh-dur-1: 0ms;
+    --fh-dur-2: 0ms;
+    --fh-dur-3: 0ms;
+    --fh-tilt-x: 0deg;
+    --fh-tilt-y: 0deg;
+  }
+}

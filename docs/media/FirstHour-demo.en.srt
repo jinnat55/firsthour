@@ -1,0 +1,79 @@
+1
+00:00:00,800 --> 00:00:04,140
+You just paid a stranger, and now your heart is racing.
+
+2
+00:00:04,290 --> 00:00:11,450
+The first hour decides what is still possible. Most people spend it searching, panicking, or paying again.
+
+3
+00:00:11,600 --> 00:00:16,600
+This is FirstHour. A private, offline plan for the first hour after a scam.
+
+4
+00:00:16,750 --> 00:00:21,280
+No account, no A.I., and nothing you type ever leaves this device.
+
+5
+00:00:21,430 --> 00:00:28,320
+Meet Maria. She just sent eighteen hundred dollars to a fake bank agent, and shared a one-time code.
+
+6
+00:00:28,470 --> 00:00:33,360
+Four quick questions: where you are, when it happened, what happened, and any details.
+
+7
+00:00:33,510 --> 00:00:37,650
+Rough answers are fine. Everything stays in this browser.
+
+8
+00:00:37,800 --> 00:00:43,140
+Now, an ordered plan. First, right now: call your bank, using the number on your card.
+
+9
+00:00:43,290 --> 00:00:49,050
+The exact words to say are filled in, with the amount and timing, and one tap copies them.
+
+10
+00:00:49,200 --> 00:00:55,680
+Every step shows how certain it is, and links to its official source. Nothing here promises your money back.
+
+11
+00:00:55,830 --> 00:01:02,560
+The last section warns about the cruel second scam: someone offering to recover your money, for a fee.
+
+12
+00:01:02,710 --> 00:01:10,790
+Scam messages hold secrets. Paste one here, and the card number, the code, and the phone number are blacked out, on this device.
+
+13
+00:01:10,940 --> 00:01:18,460
+Save the redacted version, then print a one-page summary for your bank, or add follow-up reminders to your calendar.
+
+14
+00:01:18,610 --> 00:01:23,210
+The report page puts your bank first, then the official bodies for your country.
+
+15
+00:01:23,360 --> 00:01:29,630
+Switch country, and the routes change. In the United Kingdom, that starts with one five nine.
+
+16
+00:01:29,780 --> 00:01:35,560
+Weeks later, a message arrives. An agent says they can recover your money, for a small fee.
+
+17
+00:01:35,710 --> 00:01:45,760
+The shield checks it against known recovery scam patterns, and quotes exactly what looked wrong. It never says a message is safe, only what to watch for.
+
+18
+00:01:45,910 --> 00:01:53,600
+The privacy page shows exactly what is stored, and the policy your browser enforces: no network connections at all.
+
+19
+00:01:53,750 --> 00:02:01,730
+One tap erases everything. And it states its limits plainly: it cannot recover money, and it is not legal advice.
+
+20
+00:02:01,880 --> 00:02:12,000
+FirstHour. Built for the worst hour of someone's month. Open source, synthetic data only, and built with A.I. assistance from Claude.

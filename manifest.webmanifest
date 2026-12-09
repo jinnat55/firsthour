@@ -1,0 +1,15 @@
+{
+  "name": "FirstHour: the first hour after a scam",
+  "short_name": "FirstHour",
+  "description": "A private, offline recovery plan for scam victims. Nothing leaves your device.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061224",
+  "theme_color": "#061224",
+  "lang": "en",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

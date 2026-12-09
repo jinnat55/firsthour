@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-helper="off" data-contrast="normal">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#061224">
+  <meta name="description" content="A private, offline plan for the first hour after a scam. No account, no AI, nothing leaves your device.">
+  <title>FirstHour: the first hour after a scam</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/print.css" media="print">
+  <script type="module" src="src/ui/app.js"></script>
+</head>
+<body>
+  <a class="c-skip-link" href="#main">Skip to main content</a>
+
+  <header class="c-header">
+    <a class="c-brand" href="#/" data-nav="home">
+      <img class="c-brand__mark" src="assets/icon.svg" alt="" width="32" height="32">
+      <span class="c-brand__name">FirstHour</span>
+    </a>
+    <nav class="c-nav" aria-label="Main">
+      <ul class="c-nav__list">
+        <li><a class="c-nav__link" href="#/plan" data-nav="plan">Plan</a></li>
+        <li><a class="c-nav__link" href="#/evidence" data-nav="evidence">Evidence</a></li>
+        <li><a class="c-nav__link" href="#/report" data-nav="report">Report</a></li>
+        <li><a class="c-nav__link" href="#/shield" data-nav="shield">Shield</a></li>
+        <li><a class="c-nav__link" href="#/helper" data-nav="helper">Helper</a></li>
+        <li><a class="c-nav__link" href="#/trust" data-nav="trust">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="c-main" tabindex="-1">
+    <div id="view" class="c-view-root">
+      <noscript>
+        <section class="c-card c-card--warning">
+          <h1>FirstHour needs JavaScript</h1>
+          <p>This page runs entirely on your device and sends nothing anywhere, but it needs JavaScript to build your plan.</p>
+          <p>Right now: call your bank using the number on your card, say it is fraud, and do not pay anyone who offers to recover your money.</p>
+        </section>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="c-footer">
+    <p>Not legal or financial advice. FirstHour cannot recover money or guarantee any outcome. No AI. Nothing you type leaves this device.</p>
+    <p><a href="#/trust">How this works and its limits</a></p>
+  </footer>
+
+  <div id="announcer" class="u-visually-hidden" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

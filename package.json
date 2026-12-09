@@ -1,0 +1,13 @@
+{
+  "name": "firsthour",
+  "version": "0.1.0",
+  "description": "Local-first, offline recovery plan for the first hour after a scam. No AI, no server, nothing leaves the device.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "serve": "node scripts/serve.mjs"
+  }
+}

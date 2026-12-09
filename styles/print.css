@@ -1,0 +1,39 @@
+/* Print: one clean page of ink on paper. Loaded with media="print". */
+@page { margin: 14mm; }
+
+:root {
+  --fh-text: #111111;
+  --fh-muted: #333333;
+  --fh-accent: #0f766e;   /* 5.47:1 on white */
+  --fh-urgent: #92400e;   /* 7.09:1 on white */
+}
+
+html, body { background: #ffffff !important; color: #111111 !important; }
+body { font-size: 12pt; line-height: 1.45; }
+
+.c-header, .c-footer nav, .c-nav, .c-skip-link, .c-btn, .u-no-print, #announcer { display: none !important; }
+
+.c-card, .c-banner, .c-choice {
+  background: #ffffff !important;
+  border: 1px solid #555555 !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  break-inside: avoid;
+}
+.c-tilt { transform: none !important; }
+.c-script { border-left-color: #0f766e; background: #f3f3f3 !important; }
+.c-chip { color: #111111 !important; }
+a { color: #111111; text-decoration: underline; }
+a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; word-break: break-all; }
+h1, h2, h3 { break-after: avoid; }
+.c-step { break-inside: avoid; }
+.u-print-only { display: block !important; }
+
+/* Action card + evidence summary print clean */
+.c-view { gap: 0.6rem; }
+.c-preview { background: #ffffff !important; border: 1px solid #555555 !important; box-shadow: none !important; max-height: none !important; overflow: visible !important; color: #111111 !important; }
+.c-verdict, .c-order { box-shadow: none !important; }
+.c-box { border-color: #111111; }
+.c-hero__art { display: none; }
+.u-no-print, .c-actions { display: none !important; }
